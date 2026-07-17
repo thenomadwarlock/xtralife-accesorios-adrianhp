@@ -1,0 +1,404 @@
+[
+  {
+    "local_path": "assets/images/branding/logo.white.svg",
+    "remote_candidates": [
+      "https://www.xtralife.com/assets/logo.white.svg",
+      "https://www.xtralife.com/assets/icons/logo.white.svg"
+    ]
+  },
+  {
+    "local_path": "assets/images/banners/WJCZ-Y1ZJ708653-fullhd_w1920_h1080_q75-ns-horiditto-dt-1783085345.webp",
+    "remote_candidates": [
+      "https://static.xtralife.com/conversions/WJCZ-Y1ZJ708653-fullhd_w1920_h1080_q75-ns-horiditto-dt-1783085345.webp"
+    ]
+  },
+  {
+    "local_path": "assets/images/banners/3MC4-MQPW708200-fullhd_w1920_h1080_q75-web-shinestar-summer-campaign-4000x1250-v2-1782805750.webp",
+    "remote_candidates": [
+      "https://static.xtralife.com/conversions/3MC4-MQPW708200-fullhd_w1920_h1080_q75-web-shinestar-summer-campaign-4000x1250-v2-1782805750.webp"
+    ]
+  },
+  {
+    "local_path": "assets/images/banners/KXCM-NDK5707505-fullhd_w1920_h1080_q75-ns-joystickflexistrike-dt-1782217021.webp",
+    "remote_candidates": [
+      "https://static.xtralife.com/conversions/KXCM-NDK5707505-fullhd_w1920_h1080_q75-ns-joystickflexistrike-dt-1782217021.webp"
+    ]
+  },
+  {
+    "local_path": "assets/images/products/NMCZ-84P0709846-medium_w640_h480_q75-r-flexstrike-ps5-1784104487.webp",
+    "remote_candidates": [
+      "https://static.xtralife.com/conversions/NMCZ-84P0709846-medium_w640_h480_q75-r-flexstrike-ps5-1784104487.webp"
+    ]
+  },
+  {
+    "local_path": "assets/images/products/3MC4-MXQ1708819-medium_w640_h480_q75-r-horidittoseries-nsw2-1783325297.webp",
+    "remote_candidates": [
+      "https://static.xtralife.com/conversions/3MC4-MXQ1708819-medium_w640_h480_q75-r-horidittoseries-nsw2-1783325297.webp"
+    ]
+  },
+  {
+    "local_path": "assets/images/products/98C0-31WR704005-medium_w640_h480_q75-r-auricularesxboxforza-1779880003.webp",
+    "remote_candidates": [
+      "https://static.xtralife.com/conversions/98C0-31WR704005-medium_w640_h480_q75-r-auricularesxboxforza-1779880003.webp"
+    ]
+  },
+  {
+    "local_path": "assets/images/products/MYCX-PPMK691453-medium_w640_h480_q75-asset-kirbypowera-poster-1772625107.webp",
+    "remote_candidates": [
+      "https://static.xtralife.com/conversions/MYCX-PPMK691453-medium_w640_h480_q75-asset-kirbypowera-poster-1772625107.webp"
+    ]
+  },
+  {
+    "local_path": "assets/images/products/3MC2-WJKY689045-medium_w640_h480_q75-r-astrobot-limiteddualsense-1771419492.webp",
+    "remote_candidates": [
+      "https://static.xtralife.com/conversions/3MC2-WJKY689045-medium_w640_h480_q75-r-astrobot-limiteddualsense-1771419492.webp"
+    ]
+  },
+  {
+    "local_path": "assets/images/products/ZJCQ-P0XQ680506-medium_w640_h480_q75-r-mandosvolantemariokartworld-1767104361.webp",
+    "remote_candidates": [
+      "https://static.xtralife.com/conversions/ZJCQ-P0XQ680506-medium_w640_h480_q75-r-mandosvolantemariokartworld-1767104361.webp"
+    ]
+  },
+  {
+    "local_path": "assets/images/products/ZJCQ-PX0Z671271-medium_w640_h480_q75-descado-mando-resident-evil-1761840892.webp",
+    "remote_candidates": [
+      "https://static.xtralife.com/conversions/ZJCQ-PX0Z671271-medium_w640_h480_q75-descado-mando-resident-evil-1761840892.webp"
+    ]
+  },
+  {
+    "local_path": "assets/icons/ui/mobile-cart.svg",
+    "remote_candidates": [
+      "https://www.xtralife.com/assets/icons/mobile-cart.svg",
+      "https://www.xtralife.com/assets/mobile-cart.svg"
+    ]
+  },
+  {
+    "local_path": "assets/icons/ui/right-arrow-white.svg",
+    "remote_candidates": [
+      "https://www.xtralife.com/assets/icons/right-arrow-white.svg",
+      "https://www.xtralife.com/assets/right-arrow-white.svg"
+    ]
+  },
+  {
+    "local_path": "assets/images/products/0MCW-M4PK698009-medium_w640_h480_q75-04b-neogeo-memorycard-boxshot-s-1776355837.webp",
+    "remote_candidates": [
+      "https://static.xtralife.com/conversions/0MCW-M4PK698009-medium_w640_h480_q75-04b-neogeo-memorycard-boxshot-s-1776355837.webp"
+    ]
+  },
+  {
+    "local_path": "assets/images/products/JQC5-1W01698015-medium_w640_h480_q75-02b-neogeo-arcadestickwireless-boxshot-1776355840.webp",
+    "remote_candidates": [
+      "https://static.xtralife.com/conversions/JQC5-1W01698015-medium_w640_h480_q75-02b-neogeo-arcadestickwireless-boxshot-1776355840.webp"
+    ]
+  },
+  {
+    "local_path": "assets/images/products/KXC2-8WMK698011-medium_w640_h480_q75-03b-neogeo-gamepadwireless-boxshot-1776355837.webp",
+    "remote_candidates": [
+      "https://static.xtralife.com/conversions/KXC2-8WMK698011-medium_w640_h480_q75-03b-neogeo-gamepadwireless-boxshot-1776355837.webp"
+    ]
+  },
+  {
+    "local_path": "assets/images/products/ZJC8-X5W4707732-medium_w640_h480_q75-flightstickhori1-1782385384.webp",
+    "remote_candidates": [
+      "https://static.xtralife.com/conversions/ZJC8-X5W4707732-medium_w640_h480_q75-flightstickhori1-1782385384.webp"
+    ]
+  },
+  {
+    "local_path": "assets/images/products/NMCQ-3113690094-medium_w640_h480_q75-mandowirelessevercade-1771946295.webp",
+    "remote_candidates": [
+      "https://static.xtralife.com/conversions/NMCQ-3113690094-medium_w640_h480_q75-mandowirelessevercade-1771946295.webp"
+    ]
+  },
+  {
+    "local_path": "assets/images/products/89C4-21ZY706610-medium_w640_h480_q75-fightsticksony-1781596188.webp",
+    "remote_candidates": [
+      "https://static.xtralife.com/conversions/89C4-21ZY706610-medium_w640_h480_q75-fightsticksony-1781596188.webp"
+    ]
+  },
+  {
+    "local_path": "assets/images/products/ZJC8-XD7M708505-medium_w640_h480_q75-mand-nsw2-portada-1782999957.webp",
+    "remote_candidates": [
+      "https://static.xtralife.com/conversions/ZJC8-XD7M708505-medium_w640_h480_q75-mand-nsw2-portada-1782999957.webp"
+    ]
+  },
+  {
+    "local_path": "assets/icons/ui/left-big-arrow.svg",
+    "remote_candidates": [
+      "https://www.xtralife.com/assets/icons/left-big-arrow.svg",
+      "https://www.xtralife.com/assets/left-big-arrow.svg"
+    ]
+  },
+  {
+    "local_path": "assets/images/products/1MC2-8638640348-medium_w640_h480_q75-controllerpro-1743695348.webp",
+    "remote_candidates": [
+      "https://static.xtralife.com/conversions/1MC2-8638640348-medium_w640_h480_q75-controllerpro-1743695348.webp"
+    ]
+  },
+  {
+    "local_path": "assets/images/products/Y3C6-K89J640346-medium_w640_h480_q75-tarjetaexpress-2-1743695348.webp",
+    "remote_candidates": [
+      "https://static.xtralife.com/conversions/Y3C6-K89J640346-medium_w640_h480_q75-tarjetaexpress-2-1743695348.webp"
+    ]
+  },
+  {
+    "local_path": "assets/images/products/5RCJ-ND1J643502-medium_w640_h480_q75-protectorblackfire1-1746432029.webp",
+    "remote_candidates": [
+      "https://static.xtralife.com/conversions/5RCJ-ND1J643502-medium_w640_h480_q75-protectorblackfire1-1746432029.webp"
+    ]
+  },
+  {
+    "local_path": "assets/images/products/7DC7-K038683791-medium_w640_h480_q75-metalkinflower-1769179301.webp",
+    "remote_candidates": [
+      "https://static.xtralife.com/conversions/7DC7-K038683791-medium_w640_h480_q75-metalkinflower-1769179301.webp"
+    ]
+  },
+  {
+    "local_path": "assets/images/products/WJC8-X8D0640320-medium_w640_h480_q75-nsw2-carryingcase-1743692843.webp",
+    "remote_candidates": [
+      "https://static.xtralife.com/conversions/WJC8-X8D0640320-medium_w640_h480_q75-nsw2-carryingcase-1743692843.webp"
+    ]
+  },
+  {
+    "local_path": "assets/images/products/JQC5-3511640331-medium_w640_h480_q75-tarjetaexpress-1743694107.webp",
+    "remote_candidates": [
+      "https://static.xtralife.com/conversions/JQC5-3511640331-medium_w640_h480_q75-tarjetaexpress-1743694107.webp"
+    ]
+  },
+  {
+    "local_path": "assets/icons/ui/right-big-arrow.svg",
+    "remote_candidates": [
+      "https://www.xtralife.com/assets/icons/right-big-arrow.svg",
+      "https://www.xtralife.com/assets/right-big-arrow.svg"
+    ]
+  },
+  {
+    "local_path": "assets/images/products/D9CQ-501M487662-medium_w640_h480_q75-052-024-bk-riffmaster-guitar-front-1711531590.webp",
+    "remote_candidates": [
+      "https://static.xtralife.com/conversions/D9CQ-501M487662-medium_w640_h480_q75-052-024-bk-riffmaster-guitar-front-1711531590.webp"
+    ]
+  },
+  {
+    "local_path": "assets/images/products/1MC2-3R73477422-medium_w640_h480_q75-victrixblancops5-17-1708356729.webp",
+    "remote_candidates": [
+      "https://static.xtralife.com/conversions/1MC2-3R73477422-medium_w640_h480_q75-victrixblancops5-17-1708356729.webp"
+    ]
+  },
+  {
+    "local_path": "assets/images/products/PJCD-P319704016-medium_w640_h480_q75-mandovictrixfatalfury-1779882512.webp",
+    "remote_candidates": [
+      "https://static.xtralife.com/conversions/PJCD-P319704016-medium_w640_h480_q75-mandovictrixfatalfury-1779882512.webp"
+    ]
+  },
+  {
+    "local_path": "assets/images/products/VY3C-NRDR59280-medium_w640_h480_q75-VY3CNRDR59280-original-portada20467-1537314934.webp",
+    "remote_candidates": [
+      "https://static.xtralife.com/conversions/VY3C-NRDR59280-medium_w640_h480_q75-VY3CNRDR59280-original-portada20467-1537314934.webp"
+    ]
+  },
+  {
+    "local_path": "assets/images/products/2MCP-3KQK343910-medium_w640_h480_q75-auriculare-3d-cuello-hori-negro-1629211233.webp",
+    "remote_candidates": [
+      "https://static.xtralife.com/conversions/2MCP-3KQK343910-medium_w640_h480_q75-auriculare-3d-cuello-hori-negro-1629211233.webp"
+    ]
+  },
+  {
+    "local_path": "assets/images/products/60CY-4M3N378226-medium_w640_h480_q75-bnk-9073quickshotpro-pak-frnt-edit-1024x1024-1642423074.webp",
+    "remote_candidates": [
+      "https://static.xtralife.com/conversions/60CY-4M3N378226-medium_w640_h480_q75-bnk-9073quickshotpro-pak-frnt-edit-1024x1024-1642423074.webp"
+    ]
+  },
+  {
+    "local_path": "assets/images/products/PJCN-ZJJN378247-medium_w640_h480_q75-bnk-9070powerstand-front-pak-1024x1024-1642424164.webp",
+    "remote_candidates": [
+      "https://static.xtralife.com/conversions/PJCN-ZJJN378247-medium_w640_h480_q75-bnk-9070powerstand-front-pak-1024x1024-1642424164.webp"
+    ]
+  },
+  {
+    "local_path": "assets/images/products/5RC8-6ZZY378254-medium_w640_h480_q75-bnk-9079hyperkitx-pk-frnt-1024x1024-1642424573.webp",
+    "remote_candidates": [
+      "https://static.xtralife.com/conversions/5RC8-6ZZY378254-medium_w640_h480_q75-bnk-9079hyperkitx-pk-frnt-1024x1024-1642424573.webp"
+    ]
+  },
+  {
+    "local_path": "assets/images/products/MYC3-MY4K378239-medium_w640_h480_q75-bnk-9084prokit-pak-front-1024x1024-1642423740.webp",
+    "remote_candidates": [
+      "https://static.xtralife.com/conversions/MYC3-MY4K378239-medium_w640_h480_q75-bnk-9084prokit-pak-front-1024x1024-1642423740.webp"
+    ]
+  },
+  {
+    "local_path": "assets/images/products/QJC9-82DX411796-medium_w640_h480_q75-bateriasdoblesblancas-1661942891.webp",
+    "remote_candidates": [
+      "https://static.xtralife.com/conversions/QJC9-82DX411796-medium_w640_h480_q75-bateriasdoblesblancas-1661942891.webp"
+    ]
+  },
+  {
+    "local_path": "assets/images/products/5RCJ-3WK8668493-medium_w640_h480_q75-pack-keyboard-mouse-tanooki-portada-1760349072.webp",
+    "remote_candidates": [
+      "https://static.xtralife.com/conversions/5RCJ-3WK8668493-medium_w640_h480_q75-pack-keyboard-mouse-tanooki-portada-1760349072.webp"
+    ]
+  },
+  {
+    "local_path": "assets/images/products/V2MC-ZYWP59885-medium_w640_h480_q75-59885-original-portada20381-1541696930.webp",
+    "remote_candidates": [
+      "https://static.xtralife.com/conversions/V2MC-ZYWP59885-medium_w640_h480_q75-59885-original-portada20381-1541696930.webp"
+    ]
+  },
+  {
+    "local_path": "assets/images/products/WJCQ-8W3R260090-medium_w640_h480_q75-switchpackcajas01-1588667071.webp",
+    "remote_candidates": [
+      "https://static.xtralife.com/conversions/WJCQ-8W3R260090-medium_w640_h480_q75-switchpackcajas01-1588667071.webp"
+    ]
+  },
+  {
+    "local_path": "assets/images/products/ZJCQ-3WDN641555-medium_w640_h480_q75-a-render-1-1-1744616106.webp",
+    "remote_candidates": [
+      "https://static.xtralife.com/conversions/ZJCQ-3WDN641555-medium_w640_h480_q75-a-render-1-1-1744616106.webp"
+    ]
+  },
+  {
+    "local_path": "assets/images/products/V0MC-NX8P61911-medium_w640_h480_q75-61911-original-portada20388-1541696933.webp",
+    "remote_candidates": [
+      "https://static.xtralife.com/conversions/V0MC-NX8P61911-medium_w640_h480_q75-61911-original-portada20388-1541696933.webp"
+    ]
+  },
+  {
+    "local_path": "assets/images/products/E60C-KRPZ52883-medium_w640_h480_q75-52883-original-portada20390-1541696934.webp",
+    "remote_candidates": [
+      "https://static.xtralife.com/conversions/E60C-KRPZ52883-medium_w640_h480_q75-52883-original-portada20390-1541696934.webp"
+    ]
+  },
+  {
+    "local_path": "assets/icons/payment/payment-methods.svg",
+    "remote_candidates": [
+      "https://www.xtralife.com/assets/icons/payment-methods.svg",
+      "https://www.xtralife.com/assets/payment-methods.svg"
+    ]
+  },
+  {
+    "local_path": "assets/icons/payment/payment-mc.svg",
+    "remote_candidates": [
+      "https://www.xtralife.com/assets/icons/payment-mc.svg",
+      "https://www.xtralife.com/assets/payment-mc.svg"
+    ]
+  },
+  {
+    "local_path": "assets/icons/payment/payment-visa.svg",
+    "remote_candidates": [
+      "https://www.xtralife.com/assets/icons/payment-visa.svg",
+      "https://www.xtralife.com/assets/payment-visa.svg"
+    ]
+  },
+  {
+    "local_path": "assets/icons/payment/payment-sequra.svg",
+    "remote_candidates": [
+      "https://www.xtralife.com/assets/icons/payment-sequra.svg",
+      "https://www.xtralife.com/assets/payment-sequra.svg"
+    ]
+  },
+  {
+    "local_path": "assets/icons/payment/payment-paypal.svg",
+    "remote_candidates": [
+      "https://www.xtralife.com/assets/icons/payment-paypal.svg",
+      "https://www.xtralife.com/assets/payment-paypal.svg"
+    ]
+  },
+  {
+    "local_path": "assets/icons/payment/payment-wt.svg",
+    "remote_candidates": [
+      "https://www.xtralife.com/assets/icons/payment-wt.svg",
+      "https://www.xtralife.com/assets/payment-wt.svg"
+    ]
+  },
+  {
+    "local_path": "assets/icons/ui/help-green.svg",
+    "remote_candidates": [
+      "https://www.xtralife.com/assets/icons/help-green.svg",
+      "https://www.xtralife.com/assets/help-green.svg"
+    ]
+  },
+  {
+    "local_path": "assets/icons/ui/chat.svg",
+    "remote_candidates": [
+      "https://www.xtralife.com/assets/icons/chat.svg",
+      "https://www.xtralife.com/assets/chat.svg"
+    ]
+  },
+  {
+    "local_path": "assets/icons/ui/email.svg",
+    "remote_candidates": [
+      "https://www.xtralife.com/assets/icons/email.svg",
+      "https://www.xtralife.com/assets/email.svg"
+    ]
+  },
+  {
+    "local_path": "assets/icons/social/facebook.svg",
+    "remote_candidates": [
+      "https://www.xtralife.com/assets/icons/facebook.svg",
+      "https://www.xtralife.com/assets/facebook.svg"
+    ]
+  },
+  {
+    "local_path": "assets/icons/social/x.svg",
+    "remote_candidates": [
+      "https://www.xtralife.com/assets/icons/x.svg",
+      "https://www.xtralife.com/assets/x.svg"
+    ]
+  },
+  {
+    "local_path": "assets/icons/social/bluesky.svg",
+    "remote_candidates": [
+      "https://www.xtralife.com/assets/icons/bluesky.svg",
+      "https://www.xtralife.com/assets/bluesky.svg"
+    ]
+  },
+  {
+    "local_path": "assets/icons/social/instagram.svg",
+    "remote_candidates": [
+      "https://www.xtralife.com/assets/icons/instagram.svg",
+      "https://www.xtralife.com/assets/instagram.svg"
+    ]
+  },
+  {
+    "local_path": "assets/icons/social/tiktok.svg",
+    "remote_candidates": [
+      "https://www.xtralife.com/assets/icons/tiktok.svg",
+      "https://www.xtralife.com/assets/tiktok.svg"
+    ]
+  },
+  {
+    "local_path": "assets/icons/social/telegram.svg",
+    "remote_candidates": [
+      "https://www.xtralife.com/assets/icons/telegram.svg",
+      "https://www.xtralife.com/assets/telegram.svg"
+    ]
+  },
+  {
+    "local_path": "assets/icons/social/youtube.svg",
+    "remote_candidates": [
+      "https://www.xtralife.com/assets/icons/youtube.svg",
+      "https://www.xtralife.com/assets/youtube.svg"
+    ]
+  },
+  {
+    "local_path": "assets/icons/ui/quienes-somos.svg",
+    "remote_candidates": [
+      "https://www.xtralife.com/assets/icons/quienes-somos.svg",
+      "https://www.xtralife.com/assets/quienes-somos.svg"
+    ]
+  },
+  {
+    "local_path": "assets/icons/ui/big-icon-24hs.svg",
+    "remote_candidates": [
+      "https://www.xtralife.com/assets/icons/big-icon-24hs.svg",
+      "https://www.xtralife.com/assets/big-icon-24hs.svg"
+    ]
+  },
+  {
+    "local_path": "assets/images/ui/Trustpilot_brandmark_star.png",
+    "remote_candidates": [
+      "https://www.xtralife.com/assets/Trustpilot_brandmark_star.png",
+      "https://www.xtralife.com/assets/images/Trustpilot_brandmark_star.png"
+    ]
+  }
+]

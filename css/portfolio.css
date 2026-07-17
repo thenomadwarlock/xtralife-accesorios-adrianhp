@@ -1,0 +1,46 @@
+/* Ajustes de la copia estática para GitHub Pages */
+html { scroll-behavior: smooth; }
+body { margin: 0; min-width: 320px; background: #f0f2f2; }
+#static-xtralife-page { min-height: 100vh; }
+header-desktop, global-alerts, breadcrumbs, footer, landing, landing-page,
+section-element, module-slider, poster, carousel, carousel-slide { display: block; }
+
+/* Ocultamos funciones de cuenta, compra y capas que requieren el backend Angular. */
+account-sidebar, cart-sidebar, menu-sidebar, newsletter-modal, cookie,
+dialog-data, asset-dialog, .accountSidebarWrapper, .overlay, #toasterWrapper,
+.buttons-container, .favouriteBtn, add-to-cart, cart-button { display: none !important; }
+
+/* Evita zonas invisibles reservadas para elementos fijos de la app original. */
+#content > .tw-h-m-144.md\:tw-h-d-120 { display: none !important; }
+
+/* La captura incluye carruseles renderizados: en estático pueden desplazarse con rueda/táctil. */
+module-slider, .module-slider, carousel, .carouselWrapper, .contextuables-scroll {
+  overflow-x: auto !important;
+  overflow-y: hidden;
+  scrollbar-width: thin;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Mantiene imágenes fluidas y evita roturas mientras entra el fallback remoto. */
+img { max-width: 100%; }
+img[data-remote-src] { min-height: 1px; }
+
+/* Los enlaces siguen siendo demostrativos y se abren en xtralife. */
+a { cursor: pointer; }
+
+/* Pequeña etiqueta de portfolio, sin interferir con el diseño principal. */
+.portfolio-static-note {
+  position: fixed;
+  right: 12px;
+  bottom: 12px;
+  z-index: 99999;
+  max-width: 260px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  background: rgba(33,39,41,.92);
+  color: white;
+  font: 12px/1.35 Arial, sans-serif;
+  box-shadow: 0 4px 16px rgba(0,0,0,.25);
+}
+.portfolio-static-note button { margin-left: 8px; background: transparent; color: white; border: 0; cursor: pointer; }
+@media (max-width: 800px) { .portfolio-static-note { display:none; } }
